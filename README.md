@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0078-subsets) |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0049-group-anagrams) |
+| [0068-text-justification](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0068-text-justification) |
 | [0076-minimum-window-substring](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0091-decode-ways) |
@@ -783,6 +785,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0059-spiral-matrix-ii) |
+| [0068-text-justification](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0068-text-justification) |
 | [0412-fizz-buzz](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/Chetanjangid-dev/Data_structures_and_algorithms/tree/master/0867-transpose-matrix) |
