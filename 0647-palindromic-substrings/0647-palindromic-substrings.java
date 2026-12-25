@@ -31,8 +31,8 @@ class Solution {
          else{
             dp[i][j]=-1;
          }
-         dp[i+1][j] = count_palindrome(i+1,j);
-         dp[i][j-1] = count_palindrome(i,j-1);
+         count_palindrome(i+1,j);
+         count_palindrome(i,j-1);
          return dp[i][j];
     }
     public int countSubstrings(String s) {
