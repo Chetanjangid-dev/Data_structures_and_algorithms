@@ -8,31 +8,11 @@ class Solution {
          {  count++;
             return dp[i][j] =  1;
          }
-         if(i+1 == j){
-            if(s.charAt(i) == s.charAt(j)){
-                dp[i][j] =1;
-                count++;
-            }
-            else{
-                dp[i][j]=-1;
-            }
-         }
-          ///it will ony chec thath ki curr i j branch exoplored h ya nhi agr h to is branche k sare vallid pladirmomes cout k rliye gye h to jsu return trhe fntion with whateev the res of brbach is 
-          count_palindrome(i+1,j);
-          count_palindrome(i,j-1);
-         if(i+1!=j){
-          int res;      
-          if(dp[i+1][j-1]!=0) res =  dp[i+1][j-1];
-          else{ res = count_palindrome(i+1,j-1);}
-          if(res == 1  && s.charAt(i) == s.charAt(j)){
-           dp[i][j]=1;
-            count++;
-          }
-          else{
-            dp[i][j]=-1;
-          }
-         }
-         return dp[i][j];
+         count_palindrome(i+1,j);
+         count_palindrome(i,j-1);
+         int res = s.charAt(i) == s.charAt(j) && ( i+1 ==j || count_palindrome(i+1,j-1) == 1 )?1:-1;
+         if(res == 1) count++;
+         return dp[i][j] = res; 
     }
     public int countSubstrings(String s) {
         //0  will inidtce res is not stored
