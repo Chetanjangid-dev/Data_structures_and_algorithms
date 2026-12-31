@@ -1,33 +1,29 @@
 class Solution {
     public int compress(char[] chars) {
-     int first=0;
-     int second=first;
-     int lastpos=first;
-     while(second<chars.length){
-        while(second < chars.length && chars[second]==chars[first] ){
-            second++;
+       int f = 0,s=0,w=0;
+       while(s<chars.length){
+        while(s<chars.length && chars[f] == chars[s] ){
+            s++;
         }
-        //here second!=first
-        chars[lastpos]=chars[first];
-        lastpos++;
-        int freq = second-first;
-        if(freq>1){
-           int divisor = 1;
-           while (freq / divisor >= 10) {
-               divisor *= 10;
-           }
-           while (divisor > 0) {
-               int digit = freq/ divisor;
-               chars[lastpos]=(char)(digit + '0');
-               lastpos++;
-               freq =freq % divisor;
-               divisor /= 10;
-            } 
+        int count = s -f;
+        chars[w] = chars[f];
+        w++;
+        //digit etxratcionc code
+        if(count != 1){
+          int div = 1;
+          while(count/div>=10){
+             div*=10;
+          }
+          while(div>0){
+            int digit = count/div;
+            chars[w] =(char)('0'+ digit) ;
+            w++;
+            count = count%div;
+            div/=10;
+          }
         }
-        first=second;        
-      }
-      return lastpos;
-      //actually thte lastpos-1 is last vldi index but lastps showing the lentght pf valid area
-
+        f=s;
+       }
+       return w; 
     }
 }
