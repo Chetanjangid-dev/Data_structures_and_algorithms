@@ -1,22 +1,27 @@
 class Solution {
     public int trap(int[] height) {
-        if(height.length<=2) return 0;
-        int[]  next_max = new int[height.length];
-        int max=0;
-        for(int i = height.length-1;i>=0;i--){
-            next_max[i] = max;
-            max = Math.max(height[i],max);
-        }
-        int store = 0;
-        int prev_max=0;
-        for(int i = 0;i<height.length;i++){
-           if( prev_max <= height[i] ||  next_max[i] <= height[i] ){
-             prev_max =Math.max(prev_max,height[i]); 
-            continue;
-           }
-           store += Math.abs(Math.min(prev_max,next_max[i]) - height[i]);
-            prev_max =Math.max(prev_max,height[i]); 
-        }
-        return store;
+       int left = 0;
+       int right= height.length-1;
+       int lms=0;
+       int rms=0;
+       int res =0;
+       while(left<right){
+          lms = Math.max(lms,height[left]);
+          rms=Math.max(rms,height[right]);
+          int contri;
+          if(height[left]<height[right]){
+             lms=Math.max(lms,height[left]);
+              contri = Math.min(rms,lms) -height[left];
+             left++;
+          }
+          else{
+             rms=Math.max(rms,height[right]);
+               contri = Math.min(rms,lms) -height[right];
+              right--;
+          }
+          
+          res+=contri;
+       }
+       return res;
     }
 }
