@@ -2,16 +2,12 @@
 
 class Solution {
     public String reverseVowels(String s) {
-       char[] chars = new char[s.length()];
-       for(int i= 0;i<s.length();i++){
-           chars[i] = s.charAt(i);
-       }
-       StringBuilder sb =  new StringBuilder();
+       StringBuilder sb =  new StringBuilder(s);
        int first = 0;
        int second = s.length()-1;
        while (first<second) {
-        char ch1 = Character.toLowerCase(chars[first]) ;
-        char ch2 =  Character.toLowerCase(chars[second]) ;
+        char ch1 = Character.toLowerCase(s.charAt(first)) ;
+        char ch2 =  Character.toLowerCase(s.charAt(second)) ;
         if(ch1 != 'a' &&  ch1 != 'e' && ch1 != 'i' && ch1 != 'o' && ch1 != 'u' ){
             first++;
             continue;
@@ -20,14 +16,11 @@ class Solution {
            second--;
            continue;
         }
-        char temp =  chars[first];
-        chars[first]=chars[second];
-        chars[second] = temp;
+
+        sb.setCharAt(first, s.charAt(second));
+         sb.setCharAt(second, s.charAt(first));
         first++;
         second--;
-       }
-       for(char ch:chars){
-        sb.append(ch+"");
        }
        return  sb.toString();
 
